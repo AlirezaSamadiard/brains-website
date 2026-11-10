@@ -1,0 +1,422 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.5rem;
+  /* brainsbalance — refined, premium palette.
+   * Cool neutral off-white (think Linear/Vercel), sophisticated indigo-blue accent.
+   * This reads as "expensive software" not "hobby project". */
+  --background: oklch(0.99 0.002 240);               /* near-white, cool */
+  --foreground: oklch(0.15 0.005 240);                /* near-black, cool */
+  --card: oklch(1 0 0);                              /* pure white card */
+  --card-foreground: oklch(0.15 0.005 240);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.15 0.005 240);
+  --primary: oklch(0.15 0.005 240);                  /* near-black buttons */
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.96 0.003 240);                /* light gray */
+  --secondary-foreground: oklch(0.15 0.005 240);
+  --muted: oklch(0.96 0.003 240);
+  --muted-foreground: oklch(0.45 0.005 240);
+  --accent: oklch(0.50 0.18 255);                     /* deep indigo-blue */
+  --accent-foreground: oklch(1 0 0);
+  --destructive: oklch(0.55 0.22 27);
+  --border: oklch(0.91 0.002 240);                   /* subtle gray border */
+  --input: oklch(0.91 0.002 240);
+  --ring: oklch(0.50 0.18 255);
+  --chart-1: oklch(0.50 0.18 255);
+  --chart-2: oklch(0.7 0.15 200);
+  --chart-3: oklch(0.6 0.18 145);
+  --chart-4: oklch(0.78 0.16 80);
+  --chart-5: oklch(0.65 0.22 350);
+  --sidebar: oklch(0.99 0.002 240);
+  --sidebar-foreground: oklch(0.15 0.005 240);
+  --sidebar-primary: oklch(0.15 0.005 240);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.96 0.003 240);
+  --sidebar-accent-foreground: oklch(0.15 0.005 240);
+  --sidebar-border: oklch(0.91 0.002 240);
+  --sidebar-ring: oklch(0.50 0.18 255);
+}
+
+.dark {
+  --background: oklch(0.14 0.005 240);
+  --foreground: oklch(0.97 0.002 240);
+  --card: oklch(0.18 0.005 240);
+  --card-foreground: oklch(0.97 0.002 240);
+  --popover: oklch(0.18 0.005 240);
+  --popover-foreground: oklch(0.97 0.002 240);
+  --primary: oklch(0.97 0.002 240);
+  --primary-foreground: oklch(0.14 0.005 240);
+  --secondary: oklch(0.24 0.005 240);
+  --secondary-foreground: oklch(0.97 0.002 240);
+  --muted: oklch(0.24 0.005 240);
+  --muted-foreground: oklch(0.65 0.005 240);
+  --accent: oklch(0.50 0.18 255);
+  --accent-foreground: oklch(1 0 0);
+  --destructive: oklch(0.7 0.19 22);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.50 0.18 255);
+  --chart-1: oklch(0.50 0.18 255);
+  --chart-2: oklch(0.7 0.15 200);
+  --chart-3: oklch(0.6 0.18 145);
+  --chart-4: oklch(0.78 0.16 80);
+  --chart-5: oklch(0.65 0.22 350);
+  --sidebar: oklch(0.18 0.005 240);
+  --sidebar-foreground: oklch(0.97 0.002 240);
+  --sidebar-primary: oklch(0.50 0.18 255);
+  --sidebar-primary-foreground: oklch(0.97 0.002 240);
+  --sidebar-accent: oklch(0.24 0.005 240);
+  --sidebar-accent-foreground: oklch(0.97 0.002 240);
+  --sidebar-border: oklch(1 0 0 / 12%);
+  --sidebar-ring: oklch(0.50 0.18 255);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  /* When the html has dir="rtl" (Farsi), use the Vazirmatn font by default. */
+  html[dir="rtl"] body {
+    font-family: var(--font-vazirmatn), var(--font-geist-sans), system-ui, sans-serif;
+  }
+  /* Filenames stay monospace in both directions */
+  html[dir="rtl"] .font-mono-sm {
+    font-family: var(--font-geist-mono), monospace;
+    direction: ltr;
+    unicode-bidi: embed;
+  }
+  /* Performance: skip rendering of off-screen sections to improve scroll perf.
+     The browser will render them lazily as the user scrolls. */
+  .cv-auto {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 600px;
+  }
+}
+
+@layer utilities {
+  /* dot grid background — like graph paper / blueprint */
+  .bg-dotgrid {
+    background-image: radial-gradient(circle, oklch(0.93 0.002 240 / 0.5) 1px, transparent 1px);
+    background-size: 28px 28px;
+    background-position: 0 0;
+  }
+
+  /* soft "drop-on-desk" shadow used by every scattered window/sticker */
+  .shadow-desktop {
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.18), 0 8px 16px -6px rgba(0, 0, 0, 0.1);
+  }
+  .shadow-sticker {
+    box-shadow: 0 10px 20px -8px rgba(0, 0, 0, 0.25);
+  }
+
+  /* draggable cursor affordance */
+  .cursor-grab-item {
+    cursor: grab;
+  }
+  .cursor-grab-item:active {
+    cursor: grabbing;
+  }
+
+  /* handwritten font feel used for stickers / kaomoji */
+  .font-hand {
+    font-family: var(--font-geist-sans);
+    letter-spacing: -0.01em;
+  }
+
+  /* monospace filename in window title bars */
+  .font-mono-sm {
+    font-family: var(--font-geist-mono);
+    font-size: 11px;
+    letter-spacing: -0.01em;
+  }
+
+  /* mac traffic lights */
+  .traffic-light {
+    width: 11px;
+    height: 11px;
+    border-radius: 9999px;
+    box-shadow: inset 0 0 0 0.5px rgba(0, 0, 0, 0.18);
+  }
+  .tl-red    { background-color: #FF5F57; }
+  .tl-yellow { background-color: #FEBC2E; }
+  .tl-green  { background-color: #28C840; }
+
+  /* pulse-glow used on the chat button */
+  @keyframes bb-pulse {
+    0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--bb-cursor) 45%, transparent); }
+    50% { box-shadow: 0 0 0 12px transparent; }
+  }
+  .animate-bb-pulse {
+    animation: bb-pulse 2.4s ease-out infinite;
+  }
+
+  /* gentle bobbing animation for floating kaomoji */
+  @keyframes bb-bob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+  }
+  .animate-bb-bob {
+    animation: bb-bob 3.5s ease-in-out infinite;
+  }
+
+  /* mac spinning beach ball */
+  @keyframes bb-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  .animate-bb-spin {
+    animation: bb-spin 1.4s linear infinite;
+  }
+
+  /* marquee for testimonial wall (kept from earlier in case used) */
+  @keyframes bb-marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .animate-bb-marquee {
+    animation: bb-marquee 38s linear infinite;
+  }
+  .marquee-pause:hover {
+    animation-play-state: paused;
+  }
+
+  /* dashed "hand-drawn" border */
+  .border-dashed-soft {
+    border-style: dashed;
+    border-width: 1.5px;
+  }
+
+  /* underline-scribble for links */
+  .underline-scribble {
+    background-image: linear-gradient(transparent 65%, oklch(0.55 0.22 264 / 0.35) 65%);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+
+  /* pixelated image rendering for emoji-style retro thumbnails */
+  .pixelated {
+    image-rendering: pixelated;
+  }
+
+  /* === neumorphism (mobile menu) — soft tactile pill buttons
+   * that look "pressed" into a light-gray surface === */
+  .neu-pill {
+    background-color: #F2F2F7;
+    border-radius: 20px;
+    box-shadow:
+      inset 2px 2px 5px rgba(0, 0, 0, 0.08),
+      inset -2px -2px 5px rgba(255, 255, 255, 0.9),
+      3px 3px 6px rgba(0, 0, 0, 0.04);
+    transition: box-shadow 0.2s ease, transform 0.1s ease;
+  }
+  .neu-pill:hover {
+    box-shadow:
+      inset 1px 1px 3px rgba(0, 0, 0, 0.06),
+      inset -1px -1px 3px rgba(255, 255, 255, 0.9),
+      4px 4px 8px rgba(0, 0, 0, 0.06);
+  }
+  .neu-pill:active {
+    transform: scale(0.985);
+    box-shadow:
+      inset 4px 4px 8px rgba(0, 0, 0, 0.12),
+      inset -2px -2px 4px rgba(255, 255, 255, 0.85);
+  }
+
+  /* larger neumorphic tile used for the music widget / nav squares */
+  .neu-tile {
+    background-color: #FFFFFF;
+    border-radius: 22px;
+    box-shadow:
+      0 4px 16px rgba(0, 0, 0, 0.06),
+      0 1px 2px rgba(0, 0, 0, 0.04);
+  }
+
+  /* small iOS-style toggle / status bar bits */
+  .ios-status-bar {
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.95), rgba(245, 245, 247, 0.95));
+  }
+
+  /* === FOOTER FOLDER-ART — lid opens on hover like a real macOS folder === */
+  .bb-folder {
+    perspective: 140px;
+    cursor: pointer;
+    display: inline-block;
+    transition: transform 0.2s ease-out;
+  }
+  .bb-folder:hover {
+    transform: translateY(-3px);
+    z-index: 10;
+  }
+  /* the lid is a separate SVG <g> that rotates back (open) on hover */
+  .bb-folder-lid {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .bb-folder:hover .bb-folder-lid {
+    transform: rotateX(-78deg);
+  }
+  /* subtle drop-shadow under the lid grows when open, like the folder is lifted */
+  .bb-folder svg {
+    transition: filter 0.25s ease-out;
+  }
+  .bb-folder:hover svg {
+    filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.32)) drop-shadow(0 2px 3px rgba(29, 78, 216, 0.3));
+  }
+}
+
+@layer utilities {
+  /* voice waveform bars */
+  @keyframes bb-wave {
+    0%, 100% { transform: scaleY(0.45); }
+    50% { transform: scaleY(1); }
+  }
+  .animate-bb-wave {
+    animation: bb-wave 0.9s ease-in-out infinite;
+    transform-origin: center;
+  }
+  /* reading progress in the drop demo */
+  @keyframes bb-progress {
+    0% { width: 8%; }
+    70%, 100% { width: 100%; }
+  }
+  .animate-bb-progress {
+    animation: bb-progress 3.2s ease-in-out infinite;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .animate-bb-wave, .animate-bb-progress, .animate-bb-bob, .animate-bb-spin { animation: none; }
+  }
+}
+
+/* The visitor's Brains cursor color (Settings › Cursor in the app). */
+:root {
+  --bb-cursor: #3380FF;
+  --bb-cursor-ink: #FFFFFF;
+}
+.bb-wordmark .bb-dot {
+  fill: var(--bb-cursor);
+  transition: fill 0.25s ease;
+}
+.bg-cursor-soft { background-color: color-mix(in srgb, var(--bb-cursor) 10%, white); }
+.text-cursor { color: var(--bb-cursor); }
+
+/* desk items give one small wiggle on load: "i move" */
+@keyframes bb-wiggle {
+  0%, 100% { transform: translate(0, 0) rotate(0); }
+  20% { transform: translate(-3px, -6px) rotate(-1.6deg); }
+  45% { transform: translate(3px, -3px) rotate(1.4deg); }
+  70% { transform: translate(-1px, -1px) rotate(-0.5deg); }
+}
+.animate-bb-wiggle { animation: bb-wiggle 0.9s ease-in-out 1 both; }
+@media (prefers-reduced-motion: reduce) { .animate-bb-wiggle { animation: none; } }
+
+@keyframes bb-cube { from { transform: rotateX(-22deg) rotateY(0deg); } to { transform: rotateX(-22deg) rotateY(360deg); } }
+.animate-bb-cube { animation: bb-cube 9s linear infinite; }
+@keyframes bb-rise { 0% { opacity: 0; transform: translateY(8px); } 100% { opacity: 1; transform: none; } }
+.animate-bb-rise { animation: bb-rise 0.6s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .animate-bb-cube, .animate-bb-rise { animation: none; } }
+
+@keyframes bb-fill { from { width: 0; } to { width: 100%; } }
+.animate-bb-fill { animation-name: bb-fill; animation-timing-function: linear; animation-fill-mode: both; }
+
+/* phone hero: Brains' cursor lassoes the wordmark */
+@keyframes bb-lasso {
+  0% { stroke-dashoffset: 1; opacity: 1; }
+  45%, 80% { stroke-dashoffset: 0; opacity: 1; }
+  95%, 100% { stroke-dashoffset: 0; opacity: 0; }
+}
+.animate-bb-lasso { animation: bb-lasso 4.5s ease-in-out infinite; }
+@keyframes bb-lasso-cursor {
+  0% { offset-distance: 0%; opacity: 1; }
+  45% { offset-distance: 100%; opacity: 1; }
+  80% { offset-distance: 100%; opacity: 1; }
+  95%, 100% { offset-distance: 100%; opacity: 0; }
+}
+.bb-lasso-cursor { offset-rotate: 0deg; animation: bb-lasso-cursor 4.5s ease-in-out infinite; }
+@keyframes bb-swipe { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(8px); } }
+.animate-bb-swipe { animation: bb-swipe 1.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .animate-bb-lasso, .bb-lasso-cursor, .animate-bb-swipe { animation: none; }
+}
+
+/* the 2D card: Brains draws a leader line, then pops the label in, on a loop */
+@keyframes bb-draw-line {
+  0% { stroke-dashoffset: 1; opacity: 1; }
+  12%, 88% { stroke-dashoffset: 0; opacity: 1; }
+  96%, 100% { stroke-dashoffset: 0; opacity: 0; }
+}
+.bb-draw-line { animation: bb-draw-line 7s ease-in-out infinite both; }
+@keyframes bb-draw-pop {
+  0% { opacity: 0; transform: scale(0.6); }
+  8%, 88% { opacity: 1; transform: scale(1); }
+  96%, 100% { opacity: 0; transform: scale(1); }
+}
+.bb-draw-pop { transform-box: fill-box; transform-origin: center; animation: bb-draw-pop 7s ease-out infinite both; }
+@media (prefers-reduced-motion: reduce) {
+  .bb-draw-line, .bb-draw-pop { animation: none; stroke-dashoffset: 0; opacity: 1; }
+}
+
+/* 3D viewer labels (positioned by model-viewer.tsx) */
+.bb-3d-label {
+  position: absolute; left: 0; top: 0;
+  pointer-events: auto; cursor: pointer; white-space: nowrap;
+  padding: 3px 9px; border-radius: 999px;
+  font-size: 11.5px; font-weight: 700; line-height: 1.3;
+  color: #fff; background: rgba(17, 17, 20, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(6px);
+  transition: opacity 0.25s, background 0.2s;
+}
+.bb-3d-label::before {
+  content: ""; display: inline-block; width: 6px; height: 6px; margin-inline-end: 6px;
+  border-radius: 999px; background: var(--bb-cursor); vertical-align: 1px;
+}
+.bb-3d-label[data-on="true"] { background: var(--bb-cursor); color: var(--bb-cursor-ink); }
+.bb-3d-label[data-on="true"]::before { background: var(--bb-cursor-ink); }

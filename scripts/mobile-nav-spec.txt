@@ -1,0 +1,176 @@
+===== HEYCLICKY MOBILE HAMBURGER MENU =====
+Here is a **pixel-perfect specification** for the heyclicky.com mobile navigation overlay, organized by layer.
+
+---
+
+### 1. OVERALL LAYOUT
+*   **Type:** Full-screen modal overlay (covers the entire viewport).
+*   **Background:** Solid light gray with a subtle **dot-grid pattern** (see Section 5).
+*   **Status Bar:** Yes, simulated iOS status bar at the very top:
+    *   **Left:** Time in bold sans-serif (`22:29`), black.
+    *   **Right:** Signal bars (4 solid dots), Wi-Fi icon, and battery icon (yellow/green fill).
+    *   **Height:** ~44px standard iOS safe area.
+*   **Browser Chrome:** The bottom of the screen shows a simulated mobile browser address bar (black pill shape with `heyclicky.com`) flanked by back/forward and tabs buttons. This indicates the design is presented as a screenshot within a device frame or browser view, but the nav itself is the content above it.
+
+---
+
+### 2. TOP ROW (3 Items — Left Column)
+These are stacked vertically on the left side, each a distinct "pill" button with **neumorphic** styling.
+
+#### A. "buildspace" Button
+*   **Position:** Top-left of the content grid (Row 1, Col 1).
+*   **Shape:** Full-width rounded rectangle (pill shape).
+*   **Dimensions:** Width ~48% of screen width; Height ~56px.
+*   **Border Radius:** ~20px (fully rounded ends).
+*   **Background Color:** `#F2F2F7` (very light gray/off-white).
+*   **Border/Shadow:**
+    *   **Inner Shadow (Inset):** Subtle top-left inner shadow (`rgba(255,255,255,0.8)`) giving a "pressed" or soft look.
+    *   **Outer Shadow:** Very faint drop shadow bottom-right (`rgba(0,0,0,0.04)`), creating the neumorphic "extruded" effect.
+*   **Content:**
+    *   **Icon:** WiFi/signal icon (three curved lines radiating from a dot) on the left. Color: `#8E8E93` (medium gray). Size: ~20px.
+    *   **Text:** `buildspace`
+    *   **Font:** San Francisco (system-ui), Regular weight (~400), ~17px.
+    *   **Text Color:** `#8E8E93` (medium gray).
+
+#### B. "farza's airpods" Button
+*   **Position:** Directly below buildspace (Row 2, Col 1).
+*   **Shape/Size:** Identical to above (pill, ~56px height).
+*   **Styling:** Identical background (`#F2F2F7`) and shadow treatment.
+*   **Content:**
+    *   **Icon:** Headphones icon (over-ear style) on left. Color: `#8E8E93`.
+    *   **Text:** `farza's airpods`
+    *   **Font/Color:** Same as above (Regular, `#8E8E93`).
+
+#### C. "get heyclicky" Button
+*   **Position:** Below airpods (Row 3, Col 1).
+*   **Shape/Size:** Identical pill shape.
+*   **Styling:** Same neumorphic background/shadow.
+*   **Content:**
+    *   **Icon:** Envelope/mail icon (closed envelope) on left. Color: **`#007AFF`** (iOS Blue).
+    *   **Text:** `get heyclicky`
+    *   **Font/Color:** Text is **bold** (weight ~600) and colored **`#007AFF`** (bright blue), making it the only blue/accent element in this column.
+
+---
+
+### 3. MUSIC WIDGET (Right Column — Top)
+This occupies the space to the right of the top three buttons, spanning their combined height (or slightly taller).
+
+*   **Container:**
+    *   **Shape:** Large rounded rectangle (squircle).
+    *   **Border Radius:** ~24px (more rounded than the pills).
+    *   **Background:** `#FFFFFF` (pure white) or very slightly off-white `#FAFAFA`.
+    *   **Shadow:** Soft, diffuse drop shadow (`0 4px 20px rgba(0,0,0,0.08)`) giving it elevation above the grid.
+    *   **Padding:** ~16px internal padding.
+*   **Header Row (inside widget):**
+    *   **Top Right Icon:** Speaker/volume icon (sound waves). Color: Black/Dark Gray. Size: ~18px.
+*   **Album Art:**
+    *   **Shape:** Square with rounded corners (~12px radius).
+    *   **Size:** ~80x80px or 90x90px.
+    *   **Image:** Abstract colorful pattern (looks like a blurred photo or pixel art with blues, purples, greens).
+    *   **Position:** Top-left area of the widget content.
+*   **Text Info (below album art):**
+    *   **Line 1 (Device):** `iPod Touch`
+        *   Font: System Sans-Serif, Semibold (~600), ~16-17px, Black (`#000000`).
+    *   **Line 2 (Artist):** `Ninajirachi`
+        *   Font: System Sans-Serif, Regular (~400), ~14-15px, Medium Gray (`#8E8E93`).
+*   **Bottom Right Icon:**
+    *   **Icon:** Equalizer/audio waveform icon (vertical bars of varying heights). Color: Medium Gray (`#8E8E93`). Positioned bottom-right of the text block.
+
+---
+
+### 4. NAV GRID (6 Main Buttons)
+Arranged in **2 columns × 3 rows**, positioned below the top row (below the "get heyclicky" and Music Widget rows).
+
+**Common Specifications for ALL 6 buttons:**
+*   **Shape:** Rounded Rectangle (Pill/Squircle hybrid).
+*   **Border Radius:** ~20px.
+*   **Aspect Ratio:** Nearly square but slightly wider (approx 1.2:1 ratio, or fixed height ~80px).
+*   **Background:** `#F2F2F7` (same light gray as top buttons).
+*   **Neumorphism:**
+    *   **Top/Left highlight:** Inner shadow white (`rgba(255,255,255,0.9)`), offset -2px -2px, blur 4px.
+    *   **Bottom/Right shadow:** Outer shadow dark (`rgba(0,0,0,0.06)`), offset +2px +2px, blur 6px.
+    *   This creates a soft "inset" look that feels tactile.
+*   **Border:** None visible (or 1px solid `rgba(255,255,255,0.5)` for edge definition).
+*   **Typography:**
+    *   **Font:** San Francisco (system-ui), **Semibold** (~600).
+    *   **Size:** ~17-18px.
+    *   **Color:** `#1C1C1E` (near-black/dark gray).
+    *   **Alignment:** Centered both horizontally and vertically.
+*   **Icons:** **None** (text-only labels).
+
+**Grid Positions & Labels:**
+
+| Position | Label | Notes |
+| :--- | :--- | :--- |
+| **Row 1, Left** | `home` | First button below top section |
+| **Row 1, Right** | `features` | Adjacent to home |
+| **Row 2, Left** | `pricing` | Below home |
+| **Row 2, Right** | `trust` | Below features |
+| **Row 3, Left** | `changelog` | Below pricing |
+| **Row 3, Right** | `careers` | Below trust |
+
+**Spacing:** Gap between columns is ~12-16px. Gap between rows is ~12-16px.
+
+---
+
+### 5. BACKGROUND DETAILS
+*   **Base Color:** `#F2F2F7` (iOS system group background color) or `#E5E5EA`. It matches the button backgrounds exactly, making the buttons appear "cut out" from the surface.
+*   **Pattern:** **Dot Grid** (stippled pattern).
+    *   **Dot Color:** Light gray `#D1D1D6` or `rgba(0,0,0,0.05)`.
+    *   **Dot Size:** ~1-2px diameter.
+    *   **Grid Spacing:** Dots are spaced approximately **16-20px apart** both horizontally and vertically (aligned to a grid).
+    *   **Coverage:** Covers the entire visible area behind all elements.
+
+---
+
+### 6. TYPOGRAPHY SUMMARY
+*   **Primary Font Family:** `-apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif`.
+*   **Hierarchy:**
+    *   **Nav Grid Labels:** 17px, Weight 600 (Semibold), Color `#000000` (or `#1C1C1E`).
+    *   **Top Row Labels (buildspace/airpods):** 17px, Weight 400 (Regular), Color `#8E8E93`.
+    *   **Top Row CTA (get heyclicky):** 17px, Weight 600 (Semibold), Color `#007AFF`.
+    *   **Music Title (iPod Touch):** 16px, Weight 600, Color `#000000`.
+    *   **Music Artist (Ninajirachi):** 14px, Weight 400, Color `#8E8E93`.
+
+---
+
+### 7. ADDITIONAL UI ELEMENTS (Contextual)
+
+**Close/Toggle Button (Top Left, below status bar):**
+*   **Icon:** Chevron-down or "expand" icon (two lines converging downward: `⌄` but thicker/stylized). Actually looks like a **checkmark or toggle switch icon** (two horizontal lines with a diagonal, resembling a minimized window control). Color: Black.
+*   **Position:** Absolute top-left, below status bar, margin ~20px.
+
+**Toggle Switch (Top Right, below status bar):**
+*   **Icon:** iOS-style toggle switch (pill shape with circle on right = ON state). Color: Black outline, white fill, black knob.
+*   **Position:** Absolute top-right, aligned with the close button.
+
+**Timestamp (Middle Left):**
+*   **Text:** `10:28 PM`
+*   **Style:** Light gray (`#C7C7CC`), thin weight (~300), small size (~13-15px).
+*   **Position:** Above the "buildspace" button, acting like a "last updated" or decorative timestamp.
+
+**Battery Indicator (Middle Right):**
+*   **Icon:** Battery with lightning bolt inside (charging indicator). Light gray color.
+*   **Position:** Aligned with the `10:28 PM` timestamp on the right side.
+
+---
+
+### Implementation Checklist for Pixel Perfection:
+
+1.  **Use `backdrop-filter: blur()`?** No, the background is static. Use a CSS `radial-gradient` or SVG pattern for the dot grid.
+2.  **Neumorphism CSS Trick:**
+    ```css
+    background: #f0f0f3;
+    box-shadow: 
+      inset 2px 2px 5px #d1d1d1,  /* Top-left inner */
+      inset -2px -2px 5px #ffffff, /* Bottom-right inner */
+      3px 3px 6px #d1d1d1,         /* Bottom-right outer */
+      -3px -3px 6px #ffffff;       /* Top-left outer */
+    ```
+    Adjust opacity to match the softer look in the image (shadows are more subtle than standard neumorphism).
+3.  **Grid Layout:** Use CSS Grid with `grid-template-columns: 1fr 1fr` and `gap: 12px` for the main nav. The top section can be a nested grid or flex layout where the left column has `flex-direction: column` with the 3 stacked items, and the right column contains the music widget spanning 3 rows.
+4.  **Rebranding Note:** For your clone ("brainsbalance"), replace:
+    *   `heyclicky` → `brainsbalance`
+    *   `get heyclicky` → `get brainsbalance` (keep the blue color)
+    *   URL bar text → `brainsbalance.com`
+    *   Keep all other structural elements identical.

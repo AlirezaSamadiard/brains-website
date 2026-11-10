@@ -1,0 +1,16 @@
+# keep the deploy to the site itself
+.env
+.git
+node_modules
+.next
+upload
+download
+examples
+mini-services
+tool-results
+tests
+scripts
+db
+Caddyfile
+.zscripts
+*.log

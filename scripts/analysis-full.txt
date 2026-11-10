@@ -1,0 +1,728 @@
+
+========== Screenshot 1405-08-03 at 16.51.10.png ==========
+
+Here is the exhaustive, pixel-faithful reverse-engineering breakdown of the **heycliky.com** landing page screenshot.
+
+---
+
+### **1. SECTION: Browser Chrome (macOS)**
+*   **BACKGROUND:** `#1C1C1E` (Dark mode system UI)
+*   **LAYOUT:** Standard macOS menu bar + Brave browser tab bar + address bar.
+*   **TEXT/DETAILS:**
+    *   **Menu Bar (Left):** Apple Logo, "Brave", File, Edit, View, History, Bookmarks, Profiles, Tab, Window, Help.
+    *   **Menu Bar (Right):** Accessibility 'A' icon, Battery icon (yellow), WiFi, Bluetooth, Control Center, "Sun Aban 3 16:51".
+    *   **Tab Bar:**
+        *   Tab 1: "heycliky – an ai buddy on you..." (Active tab, lighter gray).
+        *   Tab 2: "Z.ai - Advanced AI Chatbot & Agen...".
+        *   Tab 3: "brainsbalance — an ai buddy that...".
+        *   New Tab (+) button.
+    *   **Address Bar:** `<` `>` `↻` icons | Bookmark icon | `heyclikly.com` | Extension icons (Relay shield with '3', etc.) | Side panel / Share / Wallet / Downloads / Star / Shield / Hamburger menu.
+*   **COLOR PALETTE:** Tabs `#2C2C2E`, Active Tab `#3A3A3C`, Text `#F5F5F7`.
+
+---
+
+### **2. SECTION: Navigation Header**
+*   **BACKGROUND:** Pure White (`#FFFFFF`).
+*   **BORDER-BOTTOM:** Very subtle light gray border (`#E5E5E5` or similar).
+*   **LAYOUT:** Flex row, space-between. Left-aligned links, Right-aligned logo and CTA.
+*   **ALL TEXT (Left):**
+    *   **Logo:** "heyclikly" (Bold, Black, ~16px).
+    *   **Links:** features, pricing, trust, changelog, careers (Gray, ~14px, regular weight, spaced ~20px apart).
+*   **ALL TEXT (Right):**
+    *   **Icon:** A stylized "M" or mountain-like line-art logo (Black stroke).
+    *   **System Tray Icons (Right):** WiFi, Headphones, Bluetooth, Battery (with lightning bolt), Time "4:51 PM".
+    *   **CTA Link:** "get heyclikly" (Blue text, ~14px, bold).
+*   **TYPOGRAPHY:** Sans-serif (likely Inter or SF Pro). Logo is bold/black; Nav items are medium-gray.
+
+---
+
+### **3. SECTION: Hero / Intro (Top Fold)**
+*   **BACKGROUND:** Off-white / Cream (`#FAFAFA` or `#F9F9F9`).
+*   **LAYOUT:** Two-column grid (approx 50% / 50% width). Left column has text; Right column has the main visual.
+*   **LEFT COLUMN CONTENT:**
+    *   **Chat Bubble (Decoration):**
+        *   Shape: Rounded rectangle with a small tail pointing down-left.
+        *   Background: Light blue/gray gradient (`#EEF2FF` to `#E0E7FF`).
+        *   Border: Thin light blue border.
+        *   Text: "heyclikly" (Gray, centered, ~14px).
+        *   Position: Floating above the headline, slightly offset left.
+    *   **Headline:** "finally do the thing"
+        *   Color: Dark Gray (`#333333`).
+        *   Size: ~32-36px.
+        *   Weight: Medium (500).
+        *   Alignment: Left.
+    *   **Subheadline:** "from fl studio to claude code, jump into any tool, ask questions and heyclikly draws on your screen and teaches you."
+        *   Color: Light Gray (`#888888` or `#999999`).
+        *   Size: ~15-16px.
+        *   Line-height: 1.5.
+        *   Max-width: ~400px.
+*   **RIGHT COLUMN CONTENT (The "Screen" Visual):**
+    *   **Container:** A rounded rectangle representing a laptop screen or application window.
+    *   **Border:** Thick, metallic silver/gray gradient border (gives a 3D beveled look). Colors range from `#D1D5DB` to `#F3F4F6`.
+    *   **Inner Content:** A blurred/frosted glass image of a white/silver mechanical keyboard (Apple Magic Keyboard style) at an angle. There are some white, feathery decorative elements (like feathers or soft fabric) overlaying the keyboard image, creating an ethereal look.
+    *   **Overlay Icon (Bottom Right of image):** A small speaker/volume icon with an 'x' (mute icon), indicating this is a video or interactive demo that is currently muted.
+    *   **Shadow:** Soft drop shadow beneath the entire frame (`rgba(0,0,0,0.1)`).
+
+---
+
+### **4. SECTION: Feature Demo (Context Awareness)**
+*   **BACKGROUND:** Same Off-white (`#FAFAFA`) as above, seamless continuation.
+*   **LAYOUT:** Two-column grid. Left column is wide (~60%) containing the "macOS Window". Right column (~40%) contains chat bubbles and descriptive text.
+*   **LEFT COLUMN (The "Preview" Window):**
+    *   **Container Style:** Exact replica of a macOS window (Big Sur/Ventura style).
+    *   **Window Chrome:**
+        *   Top Bar Background: Light Gray (`#ECECED`).
+        *   **Traffic Lights:** Red (`#FF5F57`), Yellow (`#FEBC2E`), Green (`#28C840`) circles on the far left.
+        *   **Title:** "Preview" (Centered, gray, ~13px, system font).
+        *   **Border:** Darker gray/black stroke (`#000000` or `#1C1C1E`, ~2px thickness) with high border-radius (~12px).
+        *   **Shadow:** Heavy, diffuse black shadow (`blur(20px)`), giving it a "floating" effect.
+    *   **Window Content:**
+        *   Image: An anatomical drawing of human back muscles (trapezius, latissimus dorsi, etc.) in a vintage medical illustration style (beige/paper background, red muscle shading).
+        *   **Cursor:** A black arrow mouse cursor visible near the top left of the muscle image.
+        *   **UI Overlay:** A faint red/orange horizontal line (like a selection tool or ruler) near the cursor. Four small red dots below the line.
+        *   **Bottom Right Icon:** Speaker/Mute icon (same as previous section).
+*   **RIGHT COLUMN (Interaction Demo):**
+    *   **Background Decoration (Top):** A series of vertical gray bars of varying heights (resembling an audio waveform or equalizer), very faint (`#E5E5E5`), positioned above the chat bubbles.
+    *   **Chat Bubble 1 (User):**
+        *   Text: "heyclikly, what's this muscle called?"
+        *   Style: Blue background (`#93C5FD` or similar light blue), dark blue text, rounded corners (tail pointing left-down), subtle border.
+        *   Shadow: Soft drop shadow.
+    *   **Chat Bubble 2 (AI Response):**
+        *   Text: "on it!"
+        *   Style: Orange/Peach background (`#FED7AA` or `#FDBA74`), dark brown/black text, rounded corners (tail pointing right-up), positioned slightly lower and to the right of the first bubble.
+        *   Shadow: Soft drop shadow.
+    *   **Feature Headline:** "use your screen as context"
+        *   Position: Below the bubbles.
+        *   Style: Bold, Black (`#111827`), ~20-24px.
+    *   **Feature Description:** "if you hit a wall, you can show heyclikly and it'll walk you through the next step."
+        *   Position: Below headline.
+        *   Style: Gray (`#6B7280`), ~15px, line-height 1.6.
+
+---
+
+### **5. GLOBAL DESIGN SYSTEM SUMMARY**
+
+| Element | Specification |
+| :--- | :--- |
+| **Primary Font** | System UI / Inter / SF Pro (San Francisco) |
+| **Background Color** | `#FAFAFA` (Cool Gray 50) |
+| **Text Primary** | `#111827` (Gray 900) |
+| **Text Secondary** | `#6B7280` (Gray 500) |
+| **Accent Blue** | `#3B82F6` (Blue 500) - used for "get heyclikly" link |
+| **Card Border** | Metallic Silver Gradient (`#D1D5DB` -> `#F3F4F6`) for top image; Solid Black (`#000000`) for bottom window |
+| **Border Radius** | `12px` - `16px` (Large rounded corners throughout) |
+| **Shadows** | `box-shadow: 0 10px 40px rgba(0,0,0,0.12)` (Soft, diffuse) |
+| **Spacing** | Generous whitespace; sections have ~80-100px vertical padding |
+
+---
+
+### **6. UNIQUE DESIGN TOUCHES TO REPLICATE EXACTLY**
+
+1.  **The "Frosted" Top Image:** The keyboard image isn't just a photo; it has a heavy blur/gaussian blur applied, and the white feather overlays use `mix-blend-mode: screen` or `overlay` to look ethereal.
+2.  **macOS Window Fidelity:** The bottom window must have:
+    *   The exact traffic light colors (RGB values provided above).
+    *   The specific "Preview" title centered in the title bar.
+    *   The thick, dark border that contrasts sharply with the light page background.
+3.  **Chat Bubble Aesthetics:** These aren't flat colors. They have:
+    *   Slight inner highlights (top-left lighter).
+    *   Soft, colored drop shadows (blue shadow for blue bubble, orange shadow for orange bubble).
+    *   Tails that are small triangles using CSS `::after` pseudo-elements or SVG paths.
+4.  **Typography Hierarchy:** Notice the lowercase branding ("heyclikly") vs. sentence case headlines ("finally do the thing"). The font weight for body copy is noticeably lighter (300-400) than headings (500-600).
+5.  **The "M" Logo:** In the nav bar, the logo is a minimalist line drawing resembling two peaks or the letter M. It is not filled; it is a stroke icon.
+
+========== Screenshot 1405-08-03 at 16.51.18.png ==========
+
+Here is the exhaustive, pixel-faithful reverse-engineering specification for the **heyclikly.com** social proof / testimonials page.
+
+---
+
+## 1. GLOBAL PAGE STRUCTURE
+
+### SECTION: Browser Chrome (macOS)
+- **Background:** Standard macOS menu bar (white, ~28px height)
+- **Text (Left):** Apple logo, "Brave", File, Edit, View, History, Bookmarks, Profiles, Tab, Window, Help
+- **Text (Right):** "A" icon, battery indicator, WiFi, Bluetooth, control center icons, "Sun Aban 3 16:51"
+- **Tab Bar:** Dark gray (#2C2C2E), showing 3 tabs:
+  - Active tab: "heyclikly – an ai buddy on you..." with close X
+  - Inactive: "Z.ai – Advanced AI Chatbot & Agen..."
+  - Inactive: "brainsbalance — an ai buddy that h..."
+  - Plus (+) button for new tab
+- **Address Bar:** Dark gray (#1C1C1E), URL "heyclikly.com", bookmark icon, share icon, extensions (1Password, etc.), hamburger menu
+
+### SECTION: Navigation Bar
+- **Background:** White (#FFFFFF) with subtle bottom border (#E5E5E5)
+- **Height:** ~60px
+- **Left Content:**
+  - Logo text: "**heyclikly**" (bold, black, ~16px)
+  - Nav links (gray #666666, ~14px): features | pricing | trust | changelog | careers
+- **Center/Right Icon:** GitHub-style logo (up/down arrows in diamond shape, black, ~24px)
+- **Right Content:**
+  - Icons row: WiFi/signal icon, headphones, Bluetooth, battery "ZD" badge, time "4:51 PM"
+  - CTA link: "**get heyclikly**" (blue #2563EB, bold, ~14px)
+
+---
+
+## 2. HERO SECTION
+
+### SECTION NAME: Hero Headline
+- **Background:** Very light gray/off-white (#F9FAFB or #FAFAFA) — subtle warm tone
+- **Layout:** Full-width, centered text container (~1200px max-width)
+- **Main Headline (H1):**
+  - Text pattern: "[faded] use it everyday **[bold] they use it everyday** [faded] they use it everyd[cut off]"
+  - The phrase "**they use it everyday**" is the focal point — **black (#000000), bold, ~56-64px, centered**
+  - Surrounding text: **light gray (#D4D4D8 or #E4E4E7)**, same size, creating a "highlight" effect where only the middle phrase is fully visible/dark
+  - Font: Sans-serif (likely Inter or SF Pro), very clean, tight letter-spacing (-0.02em)
+- **Decoration (Top Right of headline):**
+  - Sticker/badge: Pink/magenta rounded shape with "**K8**" or similar text in white, rotated ~15deg clockwise, positioned overlapping the top-right of the headline area. Looks like a "vibe coding" or version sticker.
+
+---
+
+## 3. TESTIMONIALS GRID (MACOS WINDOW CARDS)
+
+### SECTION NAME: Social Proof Grid
+- **Background:** Same light gray (#F9FAFB)
+- **Layout:** CSS Grid, 3 columns, 3 rows (9 cards total visible), gap: ~20-24px
+- **Card Container Style (CRITICAL - macOS Window Metaphor):**
+  - Each card is styled as a **macOS window**:
+    - **Border-radius:** ~12px
+    - **Border:** 1px solid #D4D4D8 (light gray)
+    - **Shadow:** Subtle drop shadow (0 4px 6px -1px rgba(0,0,0,0.05))
+    - **Header bar (top 36px of each card):** 
+      - **Traffic lights:** Three circles left-aligned (Red #FF5F57, Yellow #FEBC2E, Green #28C840) — each ~12px diameter, spaced 8px apart, vertically centered in header
+      - **Close button (X):** Gray X icon on far right of header bar (~16px from edge)
+      - **Header background:** Each card has a unique **pastel gradient/tint** (see individual cards below)
+    - **Content area:** White (#FFFFFF) background below header
+    - **Padding:** ~20-24px internal padding
+
+### CARD 1 (Row 1, Col 1) — Greg Brockman
+- **Header BG:** Light mint green tint (#DCFCE7 or similar, very subtle)
+- **Avatar:** Circular, ~44px, grayscale photo of man (Greg Brockman), left-aligned
+- **Name:** "**greg brockman**" (bold, black, ~15px)
+- **Handle:** "@gdb" (gray #71717A, ~13px)
+- **Follow Button:** Right-aligned, blue outline (#3B82F6), rounded-md, "~" icon + person icon, ~32px width, ~28px height
+- **Body Text:** "gpt realtime 2 unlocks some real magic" (black #18181B, ~15px, line-height 1.5)
+- **Metadata Row:**
+  - Date: "5/30/26, 10:22 PM" (gray #A1A1AA, ~12px)
+  - Stats: Reply icon + "144" | Heart icon + "2.7K" (gray icons, ~12px)
+
+### CARD 2 (Row 1, Col 2) — William Wang
+- **Header BG:** Light blue tint (#DBEAFE)
+- **Avatar:** Circular, color photo of Asian man smiling
+- **Name:** "**william wang**" (bold)
+- **Handle:** "@iamwilliamwang"
+- **Follow Button:** Same style as Card 1
+- **Body Text:** "cool idea, been screenshotting and throwing images into claude, this is the 10x version haha"
+- **Metadata:** "4/6/26, 6:12 PM" | Heart "151"
+
+### CARD 3 (Row 1, Col 3) — Aaron Epstein
+- **Header BG:** Light pink/rose tint (#FCE7F3)
+- **Avatar:** Circular, color photo
+- **Name:** "**aaron epstein**" followed by orange verified checkmark badge (small, rounded, #F97316 bg, white check)
+- **Handle:** "@aaron_epstein"
+- **Follow Button:** Same style
+- **Body Text:** "wild new @heyclikly demo just dropped 👀" (includes eyes emoji)
+- **Metadata:** "6/16/26, 2:12 PM" | Reply "4" | Heart "102"
+
+### CARD 4 (Row 2, Col 1) — Josh Pigford
+- **Header BG:** Light cyan/sky tint (#CFFAFE or #E0F2FE)
+- **Avatar:** Circular, man with beard, outdoor lighting
+- **Name:** "**josh pigford**"
+- **Handle:** "@shpigford"
+- **Follow Button:** Same
+- **Body Text:** "dear lord baby jesus please hide this from all the ai grifters so they don't ruin it."
+- **Metadata:** "4/27/26, 3:21 AM" | Reply "4" | Heart "154"
+
+### CARD 5 (Row 2, Col 2) — Lenny Rachitsky
+- **Header BG:** Light orange/peach tint (#FFEDD5 or #FEF3C7)
+- **Avatar:** Circular, man smiling, warm tones
+- **Name:** "**lenny rachitsky**"
+- **Handle:** "@lennysan"
+- **Follow Button:** Same
+- **Body Text:** "my new favorite onboarding experience. so unique and engaging."
+- **Metadata:** "4/27/26, 1:51 PM" | Reply "19" | Heart "526"
+
+### CARD 6 (Row 2, Col 3) — Putri Karunia
+- **Header BG:** Light yellow/cream tint (#FEFCE8 or #FFFbeb)
+- **Avatar:** Circular, woman with dark hair
+- **Name:** "**putri karunia**"
+- **Handle:** "@putrikarunian"
+- **Follow Button:** Same
+- **Body Text:** "literally learning davinci resolve right now 👀, this looks awesome"
+- **Metadata:** "4/6/26, 5:46 PM" | Heart "38"
+
+### CARD 7 (Row 3, Col 1) — Joshua
+- **Header BG:** Light rose/pink tint (#FDF2F8)
+- **Avatar:** Circular, blurry/outdoor photo
+- **Name:** "**joshua**"
+- **Handle:** "@4xiom_"
+- **Follow Button:** Same
+- **Body Text:** "black magic"
+- **Metadata:** "5/30/26, 6:12 PM" | (stats faded/cut off)
+
+### CARD 8 (Row 3, Col 2) — Belabbas Anis
+- **Header BG:** Light green/mint tint (#ECFCCB or #F0FDF4)
+- **Avatar:** Circular, light/overexposed photo
+- **Name:** "**belabbas anis**"
+- **Handle:** "@0xbelabbaa"
+- **Follow Button:** Same
+- **Body Text:** "i will tell my kids that farza built this in a cave with a box of scraps" (faded/low opacity text, looks like ~50% opacity #D4D4D8)
+- **Metadata:** Faded/low opacity
+
+### CARD 9 (Row 3, Col 3) — Sharif Shameem
+- **Header BG:** Light emerald/green tint (#D1FAE5)
+- **Avatar:** Circular, man facing forward
+- **Name:** "**sharif shameem**"
+- **Handle:** "@sharifshameem"
+- **Follow Button:** Same
+- **Body Text:** "can we actually get pakwan tomorrow" (faded/low opacity)
+- **Metadata:** "4/25/26, 11:39 PM" (faded)
+
+---
+
+## 4. BOTTOM CTA BANNER
+
+### SECTION NAME: Conversion Footer
+- **Background:** White (#FFFFFF) with top border/shadow separation
+- **Container:** Centered, max-width ~800px, padding ~40px vertical
+- **Layout:** Flex row, centered, items centered
+- **Left Element:**
+  - Image: Dark square thumbnail (~80x80px), rotated ~-5deg, appears to be a space/nebula image or abstract dark visual, with slight shadow, positioned slightly overlapping the text baseline
+- **Center Text:**
+  - "**25,000+ happy users and counting.**" (black, bold, ~20-24px)
+  - "**join them**" (blue #2563EB, underline, bold, same size, clickable link style)
+- **Styling:** Clean, minimal, lots of whitespace around
+
+---
+
+## 5. DESIGN SYSTEM SPECIFICATIONS
+
+### Color Palette
+| Element | Hex Code | Usage |
+|---------|----------|-------|
+| Background Page | `#F9FAFB` | Main canvas |
+| Card Background | `#FFFFFF` | Window content area |
+| Primary Text | `#18181B` | Body copy |
+| Secondary Text | `#71717A` | Handles, dates |
+| Tertiary Text | `#A1A1AA` | Metadata stats |
+| Faded Text | `#D4D4D8` | Background headline text, faded cards |
+| Accent Blue | `#2563EB` | Links, follow buttons |
+| Border Gray | `#E4E4E7` | Card borders |
+| Traffic Red | `#FF5F57` | Window control |
+| Traffic Yellow | `#FEBC2E` | Window control |
+| Traffic Green | `#28C840` | Window control |
+
+### Typography
+- **Font Family:** System UI / Inter / SF Pro Text (San Francisco)
+- **Headline:** 700 weight, ~60px, -0.03em tracking
+- **Card Names:** 600 weight, ~15px
+- **Card Handles:** 400 weight, ~13px
+- **Card Body:** 400 weight, ~15px, line-height 1.5
+- **Metadata:** 400 weight, ~12px
+
+### Spacing & Dimensions
+- **Grid Gap:** 20px
+- **Card Width:** ~380px (flexible, 33% of container minus gaps)
+- **Card Height:** Variable (auto based on content), minimum ~180px
+- **Header Height:** 36px (traffic light bar)
+- **Border Radius Cards:** 12px
+- **Border Radius Buttons:** 6px
+- **Avatar Size:** 44px diameter
+- **Follow Button:** 32px × 28px (icon button)
+
+### Unique Design Touches to Replicate Exactly
+1. **The "MacOS Window" Metaphor:** Each testimonial is explicitly a window with traffic lights. This is the signature design element.
+2. **Pastel Header Gradients:** Each window has a different extremely subtle pastel tint in the title bar area (green, blue, pink, cyan, orange, yellow, rose, mint, emerald).
+3. **Fading Opacity:** Bottom row cards (Joshua, Belabbas, Sharif) have reduced opacity (~40-50%) to create depth/visual hierarchy suggesting "more" content below.
+4. **Headline Masking Effect:** The hero uses a "spotlight" technique where surrounding text is light gray and center is black.
+5. **Verified Badge:** Aaron Epstein's card has an orange checkmark after name.
+6. **Rotated Sticker:** The pink "K8" sticker in the hero section adds playful, indie-hacker aesthetic.
+7. **Tilted Thumbnail:** The bottom CTA has a slightly rotated dark image breaking the grid alignment.
+
+### Interactive Elements (Visual State Only)
+- **Follow Buttons:** Blue outline, hover state likely fills blue with white icon (not visible in static but implied)
+- **Navigation Links:** Simple text, no underlines except on hover (implied)
+- **Window Close (X):** Gray, top-right of each card header
+- **Join Them Link:** Blue underlined text in footer
+
+This specification should allow for an exact pixel-perfect reconstruction using HTML/CSS (Tailwind recommended for the utility classes matching these values).
+
+========== Screenshot 1405-08-03 at 16.51.24.png ==========
+
+Here is the exhaustive, pixel-faithful reverse-engineering specification for the **heyclikly.com** pricing page.
+
+---
+
+### **1. SECTION: Browser Chrome (macOS)**
+*   **BACKGROUND:** Standard macOS menu bar (`#F5F5F7` / light gray) and dark tab bar (`#1C1C1E`).
+*   **TEXT:** 
+    *   Menu Bar Left: Apple Logo, "Brave", "File", "Edit", "View", "History", "Bookmarks", "Profiles", "Tab", "Window", "Help".
+    *   Menu Bar Right: Accessibility icon ("A"), Battery, WiFi, Control Center, User ("Sun Aban 3 16:51").
+    *   Tab Bar: Three tabs open. Active tab: `heyclikly — an ai buddy on your...` with close 'x'. Inactive tabs: `Z.ai - Advanced AI Chatbot & Agen...`, `brainsbalance — an ai buddy that h...`.
+    *   URL Bar: `< >` (nav arrows), refresh icon, bookmark icon, lock icon, `heyclikly.com`, extension icons (including a red notification badge "3"), share/grid icons.
+*   **LAYOUT:** Standard macOS browser layout.
+*   **COLOR PALETTE:** 
+    *   Menu Bar: `#F5F5F7`
+    *   Tab Bar/URL Bar: `#2C2C2E`
+    *   Text: Black/Dark Gray
+*   **TYPOGRAPHY:** San Francisco (system font), ~13px, regular weight.
+
+---
+
+### **2. SECTION: Site Navigation Header**
+*   **BACKGROUND:** White (`#FFFFFF`) with a very subtle bottom border/shadow.
+*   **TEXT:** 
+    *   Left: **heyclikly** (Logo/Brand name, bold), features, pricing, trust, changelog, careers.
+    *   Right (Icons): WiFi-like icon, Headphones icon, Bluetooth icon, Battery icon, Time (**4:51 PM**), **get heyclikly** (link, blue).
+*   **LAYOUT:** Flex row, space-between. Left-aligned nav links, right-aligned status icons and CTA.
+*   **COLOR PALETTE:** 
+    *   Background: `#FFFFFF`
+    *   Nav Text: `#333333`
+    *   CTA Link: `#2563EB` (Bright Blue)
+*   **TYPOGRAPHY:** Sans-serif (likely Inter or SF Pro). Nav items ~14px. Brand name bold. "get heyclikly" medium weight.
+*   **ICONS:** 
+    *   Center: A stylized "M" or mountain peak logo (two peaks).
+    *   Right: System-status-style icons (mimicking the OS menu bar).
+
+---
+
+### **3. SECTION: Hero / Pricing Toggle**
+*   **BACKGROUND:** Full-bleed image of a **blue sky with white clouds**. The sky is a soft gradient from lighter blue at the bottom to deeper blue at the top.
+*   **TEXT:** None directly in this section except the toggle labels.
+*   **LAYOUT:** Centered content.
+*   **INTERACTIVE ELEMENTS (The Toggle):**
+    *   **Type:** Pill-shaped segmented control.
+    *   **Background:** Light blue-gray translucent (`rgba(200, 220, 255, 0.4)`).
+    *   **Options:** 
+        1.  **monthly** (Active state: White background `#FFFFFF`, black text, rounded pill shape inside the container).
+        2.  **yearly** (Inactive state: Transparent background, gray text).
+        3.  **-20%** (Badge attached to "yearly", small text, gray).
+    *   **Dimensions:** Approx 200px wide, 40px tall.
+    *   **Shadow:** Soft drop shadow on the active "monthly" pill.
+
+---
+
+### **4. SECTION: Pricing Cards (Main Content)**
+*   **BACKGROUND:** Continues the **sky background**.
+*   **LAYOUT:** CSS Grid or Flexbox. Three equal-width columns centered on the page with a gap of approx 20px. Max width container ~1100px.
+*   **CARD STYLE (macOS Window):**
+    *   Each card looks like a macOS window.
+    *   **Header Bar:** 
+        *   Free/Max: Light Gray (`#E5E5E7`).
+        *   Pro: Light Blue (`#A3C4F9`).
+        *   **Traffic Lights:** Top-left corner of each card. Red, Yellow, Green circles (~12px diameter).
+    *   **Card Body:** White (`#FFFFFF`) or very faint blue-tinted white.
+    *   **Border:** Thin light gray border (`#D1D5DB`). Rounded corners (~10-12px).
+    *   **Shadow:** Large, soft, diffuse drop shadow (`0 20px 40px rgba(0,0,0,0.1)`).
+
+#### **Card 1: FREE (Left)**
+*   **BADGE:** None.
+*   **HEADING:** **free** (Centered, Bold, ~32px, Black `#111827`).
+*   **SUBHEADING:** see what the fuss is about. (Centered, Regular, ~16px, Dark Gray `#374151`).
+*   **SUB-SUB:** best for trying it out (Centered, Italic/Regular, ~13px, Light Gray `#6B7280`).
+*   **DIVIDER:** Dotted line (`border-top: 1px dashed #D1D5DB`).
+*   **PRICE:** **$0** (Centered, Very Bold/Large, ~64px, Black).
+*   **PRICE SUB:** free forever, no card needed (Centered, ~14px, Gray).
+*   **BUTTON:** 
+    *   Label: **start free**
+    *   Style: Pill shape, White background, Black border (`1px solid #000`), Black text.
+    *   Hover state likely inverts or grays out.
+*   **SECTION HEADER:** includes (Left aligned, Gray, ~14px, uppercase/tracking-wide).
+*   **LIST ITEMS (Left aligned):**
+    *   ✅ 25 talk messages a month
+    *   ✅ plenty of dictation
+    *   ✅ 25 agent messages a month
+    *   *Icon:* Solid black circle with white checkmark.
+
+#### **Card 2: PRO (Center)**
+*   **BADGE:** **popular** (Pill shape, Blue background `#3B82F6`, White text, positioned absolutely at the top center, overlapping the header bar slightly).
+*   **HEADER BAR COLOR:** Distinctly Blue (`#93C5FD` or similar).
+*   **HEADING:** **pro** (Centered, Bold, ~32px).
+*   **SUBHEADING:** talk as much as you want.
+*   **SUB-SUB:** best for everyday use
+*   **DIVIDER:** Dotted line.
+*   **PRICE:** **$20** (Centered, Very Bold, ~64px).
+*   **PRICE SUB:** per month, billed monthly
+*   **BUTTON:** 
+    *   Label: **get pro**
+    *   Style: Pill shape, **Blue background** (`#60A5FA` or `#3B82F6`), White text, subtle inner shadow or gradient to look "glassy"/pressed.
+*   **SECTION HEADER:** includes
+*   **LIST ITEMS:**
+    *   ✅ unlimited talk
+    *   ✅ unlimited dictation
+    *   ✅ 150 agent messages a month
+
+#### **Card 3: MAX (Right)**
+*   **BADGE:** None (but has a sticker).
+*   **STICKER (Top Right):** A blue baseball cap graphic with text **"no cap!"** curving below it. Looks like a physical sticker placed on the screen.
+*   **HEADING:** **max** (Centered, Bold, ~32px).
+*   **SUBHEADING:** all the hands you need.
+*   **SUB-SUB:** best for power users
+*   **DIVIDER:** Dotted line.
+*   **PRICE:** **$100** (Centered, Very Bold, ~64px).
+*   **PRICE SUB:** per month, billed monthly
+*   **BUTTON:** 
+    *   Label: **get max**
+    *   Style: Same as "start free" (White bg, Black border).
+*   **SECTION HEADER:** includes
+*   **LIST ITEMS:**
+    *   ✅ unlimited talk
+    *   ✅ unlimited dictation
+    *   ✅ 1,000 agent messages a month
+
+---
+
+### **5. SECTION: Student Discount Banner (Terminal Style)**
+*   **POSITION:** Overlapping the bottom of the pricing cards area, centered horizontally.
+*   **STYLE:** Dark Mode Terminal Window.
+*   **BACKGROUND:** Very Dark Gray/Black (`#1C1C1E` or `#121212`).
+*   **BORDER:** Rounded corners (~10px). Traffic lights (Red/Yellow/Green) in top left.
+*   **TEXT CONTENT:**
+    *   **Header:** `< student discount >` (Green text `#4ADE80`, Monospace font, ~18px, Bold).
+    *   **Body:** 
+        `if you're a student, show us your school email or`
+        `student id! we'll give you 50% off your first month`
+        `on pro to help you out *`
+        *(Color: Gray `#9CA3AF`, Monospace, ~14px, line-height 1.5)*
+    *   **Footer:** `* open to new and existing subs.` (Very small, ~11px, Gray).
+*   **LAYOUT:** 
+    *   Text block on the left/center.
+    *   Button on the right: **reach out to us** (White pill button, black text).
+    *   Icon below text: A hand-holding-heart outline icon (white/gray).
+*   **DECORATIONS:**
+    *   **Sticker (Right side):** Text **"just ship it"** in a playful, multicolored handwritten font (pink/purple/blue), rotated slightly (+5 deg).
+    *   **Sticker (Bottom Right):** A small orange/red pixelated character or "demon" icon.
+    *   **Image (Bottom Right Corner of screen):** A small floating screenshot of the actual app interface (chat bubbles visible), giving a "picture-in-picture" effect.
+
+---
+
+### **Summary of Unique Design Touches**
+1.  **OS Mimicry:** The use of macOS traffic lights on both the pricing cards and the student discount banner creates a meta-layer (a website looking like an OS looking like a website).
+2.  **Stickers:** The "no cap!" hat and "just ship it" text break the grid and add a "Gen Z" / indie hacker aesthetic.
+3.  **Sky Background:** High-resolution photography used as a canvas makes the white cards pop.
+4.  **Terminal Aesthetic:** The student section uses code syntax (`< >`, `if/then` logic) to appeal to tech-savvy users.
+5.  **Typography Contrast:** Massive prices ($0, $20, $100) vs. small, descriptive subtext.
+
+### **Technical Implementation Notes**
+*   **Font Family:** `Inter`, `SF Pro Display`, or `System-ui`. The monospace part is likely `JetBrains Mono` or `SF Mono`.
+*   **Shadows:** Crucial for the "floating" feel. Use `box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);` for the cards.
+*   **Responsive Behavior:** On mobile, these 3 columns would stack vertically. The toggle would remain at the top.
+
+========== Screenshot 1405-08-03 at 16.51.28.png ==========
+
+Here is the exhaustive, pixel-faithful reverse-engineering specification for the **heyclikly.com** landing page (as captured in the screenshot).
+
+---
+
+## 1. SECTION: Browser Chrome (macOS)
+**BACKGROUND:** Standard macOS menu bar — translucent dark gray (`#1c1c1e` to `#2c2c2e` gradient) with system status icons on right.
+
+**ALL TEXT (Left to Right):**
+- Apple logo
+- **Brave** (bold, white)
+- File | Edit | View | History | Bookmarks | Profiles | Tab | Window | Help
+- **A** (accessibility icon) | Battery icon (yellow) | WiFi icon | Bluetooth icon | Control Center | **Sun Aban 3 16:51** (Persian/Arabic calendar date format)
+
+**LAYOUT:** 
+- Full-width top bar (~28px height)
+- Below that: Brave tab bar with three tabs:
+  - Tab 1 (active): `heyclikly – an ai buddy on you...` with close `×`
+  - Tab 2: `Z.ai – Advanced AI Chatbot & Agen...` (Z.ai favicon)
+  - Tab 3: `brainsbalance — an ai buddy that h...` (orange brain-like favicon)
+  - New tab button `+` on far right of tab bar
+
+**ADDRESS BAR ROW:**
+- Back arrow `<` | Forward arrow `>` | Refresh `↻`
+- Bookmark star icon (outline)
+- Lock icon + **heyclikly** (bold) + **.com** (regular)
+- Right side: Shield with "3" badge (Brave ad/tracker blocking), then icons: Extensions, Split view, Downloads, Favorites, Share, Security shield, Hamburger menu
+
+---
+
+## 2. SECTION: Navigation Header
+**BACKGROUND:** Pure white (`#ffffff`) with subtle bottom border or shadow.
+
+**LAYOUT:** Flexbox row, left-aligned nav links, center logo, right-aligned utilities.
+
+**ALL TEXT (Left):**
+- **heyclikly** (logo text, bold, black, ~16px)
+- features (gray, ~14px)
+- pricing (gray)
+- trust (gray)
+- changelog (gray)
+- careers (gray)
+
+**CENTER:**
+- Logo icon: Stylized "M" or mountain peaks with upward arrows (two chevrons `^^` inside a shape), black stroke
+
+**RIGHT SIDE:**
+- WiFi icon (small, gray outline)
+- Headphones icon (gray)
+- Bluetooth icon (gray)
+- Battery/lightning icon with "Z" inside (gray)
+- **4:51 PM** (gray, small)
+- **get heyclikly** (blue link, bold, ~14px)
+
+**DIMENSIONS:** Height ~60px. Padding left/right ~40px.
+
+---
+
+## 3. SECTION: FAQ Accordion / Modal Overlay
+**BACKGROUND:** White card floating over the page background (which appears to be very light gray/off-white `#f5f5f7` or similar).
+
+**CARD SPECIFICATIONS:**
+- **Position:** Centered horizontally, positioned in upper-third of viewport
+- **Dimensions:** Width ~700px (max-width), height auto (~120px)
+- **Background:** White `#ffffff`
+- **Border Radius:** ~12px
+- **Shadow:** Subtle drop shadow `0 4px 20px rgba(0,0,0,0.08)`
+- **Border:** Very light gray border `#e5e5e5`
+
+**ALL TEXT INSIDE CARD:**
+- **Heading:** `can i cancel anytime?` (bold, black, ~18px, left-aligned, padding-top ~24px, padding-left ~32px)
+- **Body:** `yes. everything is month-to-month, no lock-in. cancel in one click and keep access through the end of your cycle.` (gray `#666666`, ~15px, line-height 1.5, max-width ~600px, padding-left ~32px, padding-bottom ~24px)
+
+**INTERACTIVE ELEMENT:**
+- Close button `×` (top-right corner of card, ~20px from top/right, gray `#999`, hover state likely darker, size ~20px×20px)
+
+**NOTE:** This appears to be an expanded accordion item or modal. Behind it, faintly visible, is truncated text suggesting other FAQ items exist above it (partially obscured).
+
+---
+
+## 4. SECTION: Footer Links Grid
+**BACKGROUND:** Same light gray as main body `#f5f5f7` or `#fafafa`.
+
+**LAYOUT:** CSS Grid or Flexbox with 4 columns, evenly spaced. Starts at ~18% from left edge, ends at ~85% width.
+
+### Column 1: "product"
+**Heading:** product (bold, black, ~14px, lowercase, margin-bottom ~12px)
+**Links** (each gray `#666`, ~13px, line-height ~2.2):
+- features
+- pricing
+- changelog
+- try it
+
+### Column 2: "resources"
+**Heading:** resources (bold, black, ~14px)
+**Links:**
+- trust
+- privacy
+- referrals
+- support
+
+### Column 3: "connect"
+**Heading:** connect (bold, black, ~14px)
+**Links:**
+- instagram
+- x (twitter)
+- linkedin
+- youtube
+
+### Column 4: "disclaimer"
+**Heading:** disclaimer (bold, black, ~14px)
+**Text block** (gray, ~13px, line-height ~1.6, max-width ~220px):
+```
+*heyclikly only sees your screen when you press the hotkey - screenshots are never stored*
+```
+
+**TYPOGRAPHY NOTES:** All headings are lowercase, font-weight 600. All links are lowercase, font-weight 400, color `#555` or `#666`. Hover states likely blue or underline.
+
+---
+
+## 5. SECTION: Folder Art / "Made with Love" Decoration
+**BACKGROUND:** Transparent (overlays the light gray background).
+
+**DESCRIPTION:** This is the most distinctive visual element — **ASCII-art-style folder arrangement** spelling out a word (appears to be "MADE WITH..." or similar, though partially cut off). Uses macOS Finder-style blue folder icons.
+
+**FOLDER ICON SPECS:**
+- **Style:** Classic macOS Aqua-style folder (light blue `#6cb4ee` to `#87ceeb` gradient, white tab on top, slight 3D bevel)
+- **Size per folder:** Approximately 28px × 24px
+- **Arrangement:** Grid-based but forming letter shapes:
+  - **Letter M:** Formed by vertical stacks of folders (left stem ~4 folders high, right stem ~4 folders high, middle V connection ~3 folders)
+  - **Letter A:** Triangular formation with crossbar
+  - **Letter D:** Vertical stem + curved right side made of staggered folders
+  - **Letter E:** Vertical stem + three horizontal arms
+  - Additional letters follow, becoming more sparse toward right edge
+  - One isolated folder floats above the baseline on far right (like a detached "i" dot or accent)
+
+**POSITION:** Spans from x~18% to x~95% of viewport width, vertically centered in lower portion (y~70% to y~92%).
+
+**SHADOW:** Each folder casts a subtle drop shadow `0 2px 4px rgba(0,0,0,0.1)`.
+
+---
+
+## 6. SECTION: Mac Trash Can Icon
+**POSITION:** Left side, below footer links, aligned with start of folder art (x~10%).
+**IMAGE:** macOS Trash Can (wastebasket) icon — metallic silver/gray, cylindrical, with crumpled paper visible inside.
+**SIZE:** ~40px × 50px
+**STYLE:** Realistic macOS icon style with gloss and shadow.
+
+---
+
+## 7. SECTION: Floating Laptop Preview
+**POSITION:** Bottom-right corner (x~88%, y~88%).
+**ELEMENT:** MacBook Pro/Air laptop mockup showing the heyclikly pricing page or dashboard.
+
+**LAPTOP SPECS:**
+- **Screen content:** Shows a web interface with three pricing cards/tiers visible ($0, $20, $100 plans suggested by typical SaaS layouts)
+- **Bezel:** Black/space gray, thin
+- **Screen reflection:** Slight glossy sheen
+- **Size:** ~180px × 120px (scaled down representation)
+- **Rotation:** Slight perspective angle (not flat, appears to be in 3D space or just a clean isometric/front view)
+- **Shadow:** Heavy drop shadow `0 10px 40px rgba(0,0,0,0.2)` giving lift effect
+
+**SCREEN DETAILS (visible in miniature):**
+- Top navigation bar of the app
+- Three column layout (pricing tiers)
+- Blue CTA buttons visible on cards
+- Background of screen: Light blue/white gradient
+
+---
+
+## 8. SECTION: Copyright Bar
+**POSITION:** Very bottom center, below folder art.
+**TEXT:** `© Humansongs, Inc. 2026`
+**STYLE:** Gray `#999`, ~12px, centered, lightweight (font-weight 300).
+**NOTE:** Year is 2026 (future-dated or screenshot from future context).
+
+---
+
+## COMPLETE COLOR PALETTE
+| Element | Hex Code | Notes |
+|---------|----------|-------|
+| Page Background | `#F5F5F7` | Cool light gray (Apple-style) |
+| Card Background | `#FFFFFF` | Pure white |
+| Primary Text | `#000000` | Near-black for headings |
+| Secondary Text | `#6E6E73` | Medium gray for body |
+| Tertiary Text | `#86868B` | Light gray for metadata |
+| Accent Blue | `#007AFF` | iOS/system blue for links |
+| Folder Blue | `#5AC8FA` to `#007AFF` | Gradient macOS folder |
+| Border/Divider | `#E5E5EA` | Subtle gray borders |
+
+## TYPOGRAPHY SYSTEM
+- **Font Family:** -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif (San Francisco on macOS)
+- **Logo/Nav:** 14-16px, weight 500-600
+- **FAQ Heading:** 18-20px, weight 600
+- **FAQ Body:** 15-16px, weight 400, line-height 1.5
+- **Footer Headers:** 13-14px, weight 600
+- **Footer Links:** 13px, weight 400
+- **Copyright:** 11-12px, weight 400
+
+## UNIQUE DESIGN TOUCHES TO REPLICATE
+1. **Folder Typography:** The word formed by macOS folder icons must use actual folder images (or SVG replicas) positioned absolutely in a grid, not a font. Each folder is a separate `<img>` or `<div>` with background-image.
+2. **Floating Laptop:** The bottom-right laptop creates depth — it should have `position: fixed` or `absolute` with high z-index, casting a large soft shadow.
+3. **Trash Can:** Adds whimsical "desktop" metaphor — suggests the product lives on your desktop/machine.
+4. **FAQ Modal Style:** No heavy modal overlay (no backdrop blur/dim), just a clean card floating in the flow with a minimalist `×`.
+5. **Persian Date:** The menu bar shows "Sun Aban 3" (Iranian calendar) — this is a system-level detail indicating the user's locale, not part of the website design itself.
+6. **Brave Browser UI:** The screenshot captures the browser chrome which includes specific Brave UI elements (shield with count, specific tab styling). If replicating the *website* only, ignore browser chrome; if replicating the *screenshot*, include these details.
+
+## INTERACTIVE STATES (Inferred)
+- **Nav links:** Hover → color shift to black or blue, possibly underline
+- **"get heyclikly" link:** Hover → darker blue or underline
+- **Footer links:** Hover → blue `#007AFF`
+- **Close `×` button:** Hover → background `#f0f0f0` circle, rotate 90deg
+- **Folders:** Static decoration (no interaction), but could have subtle float animation on hover
+
+## RESPONSIVE BREAKPOINTS (Inferred)
+- **Desktop (>1024px):** As shown — 4-column footer, full folder art visible, laptop visible
+- **Tablet (768-1024px):** Footer collapses to 2 columns, folder art may clip, laptop hides or shrinks
+- **Mobile (<768px):** Single column footer, folder art scrolls horizontally or hides, FAQ card full-width with more padding
